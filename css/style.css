@@ -1,0 +1,48 @@
+/*Transparencia maneja rbga y hsl
+0.0 a 1.0 
+
+cada color se usa para cada funcion de pagina mirar eso, para construir la pag
+*/
+*{font-family: Verdana, Geneva, Tahoma, sans-serif;}
+body{
+    color: white;
+}
+h2{
+    color: white;
+}
+div {
+    font-size: 22px;
+    padding: 18px;
+
+}
+
+.container1{
+    border: 5px solid rgb(116,15, 217);
+    border-radius: 10px;
+    width: 100%;
+    overflow: hidden;
+    background: black;
+    color: orangered;
+    box-sizing: border-box; /* ✅ evita scroll horizontal */
+}
+
+.container2{
+    width: 75%;
+    overflow: auto;
+    background:hsl(60, 10%, 20%) ;
+    color: rgb(134, 217, 45);
+    border-style: dotted;
+    border-color: chocolate;
+}
+
+.container3{
+    border-style: double;
+    border-color: #B40FD9;
+    width: 50%;
+    overflow: scroll;
+    color: rgb(114, 237, 202);
+    background: rgba(91, 91, 212, 0.7);
+    white-space: nowrap; /*Evita que se adapte*/
+}
+
+
